@@ -1,0 +1,93 @@
+.page-title {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.productCard {
+    position: relative;
+}
+
+.productDes {
+    z-index: 2;
+    position: relative;
+}
+
+.appointment-note {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.error-message {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+
+.booking-container {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.booking-total {
+    color: #007bff;
+}
+
+.booking-form {
+    margin-top: 2rem;
+}
+
+.upload-form {
+    margin-bottom: 1rem;
+}
+
+.calendar-input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 200px;
+}
+
+.next-btn {
+    font-size: 1.2rem;
+}
+
+.empty-cart-container {
+    position: relative;
+    min-height: 500px;
+}
+
+.empty-cart-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    text-align: center;
+}
+
+.empty-cart-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.empty-cart-title {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.empty-cart-text {
+    margin-bottom: 1.5rem;
+    color: #666;
+}
+
+.empty-cart-link {
+    margin-top: 1rem;
+    display: inline-block;
+} 

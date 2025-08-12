@@ -1,0 +1,124 @@
+body{
+    background: rgba(218, 218, 218, 0.479);
+    overflow-x: hidden;
+    width: 100vw;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 5vh;
+    width:100vw;
+    margin-top: 2vh;
+    z-index: 10;
+    position: relative;
+    padding: 0 2vw;
+}
+.internalNav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    padding: 2vh;
+    overflow-x: hidden;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.internalNav a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 2vw;
+    padding: 2vh;
+    border: 1px solid transparent;
+}
+.internalNav a:hover{
+    border: 1px black solid;
+    border-radius: 25px;
+    background-color: black;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.admin-login-link {
+    background: #000;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-left: auto;
+    position: absolute;
+    right: 2vw;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.admin-login-link:hover {
+    background: #333;
+    color: white;
+    transform: translateY(-50%) translateY(-2px);
+}
+
+.admin-nav-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    position: absolute;
+    right: 0.5vw;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.admin-nav-section a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 1vw;
+    padding: 2vh;
+    border: 1px solid transparent;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+}
+
+.admin-nav-section a:hover {
+    border: 1px black solid;
+    border-radius: 25px;
+    background-color: black;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 2vh;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 1vw;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: #c82333;
+    transform: translateY(-2px);
+}
+
+.content{
+    z-index: 0;
+    margin-top: 4vh;
+    position: relative;
+    overflow-x: hidden;
+    width: 100vw;
+    padding-left: 0.4vw;
+}
