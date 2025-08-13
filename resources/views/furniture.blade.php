@@ -90,14 +90,6 @@
             @endif
         @endif
     </div>
-    
-    <!-- See More Button -->
-    <div class="see-more-container">
-        <button class="see-more-btn" id="seeMoreBtn">
-            <span class="see-more-text">See More Products</span>
-            <i class="see-more-icon">↓</i>
-        </button>
-    </div>
 </div>
 <script>
 // AR View functionality - Inline to ensure it's always available

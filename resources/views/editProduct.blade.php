@@ -1,4 +1,4 @@
-@extends('layout')
+@extends('layouts.admin')
 
 @section('content')
 <link rel="stylesheet" href="{{ asset('css/uploadProduct.css')}}">

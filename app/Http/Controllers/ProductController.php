@@ -301,7 +301,7 @@ class ProductController extends Controller
         
         // Check if we're coming from cart page or booking page
         if (request()->headers->get('referer') && str_contains(request()->headers->get('referer'), '/cart')) {
-            return redirect()->route('cart');
+            return redirect()->route('cart.show');
         } else {
             return redirect()->route('booking.appointment');
         }

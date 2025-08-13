@@ -30,6 +30,10 @@ Route::get('/admin/login', [AdminController::class, 'showLogin'])->name('admin.l
 Route::post('/admin/login', [AdminController::class, 'login'])->name('admin.login');
 Route::post('/admin/logout', [AdminController::class, 'logout'])->name('admin.logout');
 
+// User appointment routes (public)
+Route::post('/user-info', [App\Http\Controllers\ProductController::class, 'showUserInfoForm'])->name('user.info');
+Route::post('/agreement-pdf', [App\Http\Controllers\ProductController::class, 'generateAgreementPDF'])->name('agreement.pdf');
+
 // Protected admin routes (require authentication)
 Route::middleware(['admin'])->group(function () {
     Route::get('/uploadProduct', [App\Http\Controllers\ProductController::class, 'showUploadForm'])->name('uploadProduct');
@@ -39,9 +43,7 @@ Route::middleware(['admin'])->group(function () {
     Route::post('/product/{id}/update', [App\Http\Controllers\ProductController::class, 'update'])->name('product.update');
     Route::delete('/product/{id}', [App\Http\Controllers\ProductController::class, 'destroy'])->name('product.delete');
     Route::get('/displayProductDetail',[App\Http\Controllers\productController::class, 'displayProductDetail'])->name('displayProductDetail');
-           Route::post('/agreement-pdf', [App\Http\Controllers\ProductController::class, 'generateAgreementPDF'])->name('agreement.pdf');
-       Route::post('/user-info', [App\Http\Controllers\ProductController::class, 'showUserInfoForm'])->name('user.info');
-       Route::get('/appointments', [App\Http\Controllers\ProductController::class, 'viewAppointments'])->name('appointments');
-       Route::patch('/appointments/{id}/status', [App\Http\Controllers\ProductController::class, 'updateAppointmentStatus'])->name('appointments.update-status');
+    Route::get('/appointments', [App\Http\Controllers\ProductController::class, 'viewAppointments'])->name('appointments');
+    Route::patch('/appointments/{id}/status', [App\Http\Controllers\ProductController::class, 'updateAppointmentStatus'])->name('appointments.update-status');
 });
 
